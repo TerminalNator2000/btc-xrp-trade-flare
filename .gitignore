@@ -1,0 +1,19 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local market data cache, trade reports, and live alert state/logs
+data/
+reports/
+alerts.log
+live_state.json
+
+# Environment secrets
+.env
+.env.*

@@ -1,0 +1,48 @@
+# btc-xrp-trade-flare configuration
+
+data:
+  pairs:
+    BTC: XBTUSD
+    XRP: XRPUSD
+  # Used only to backfill historical candles older than Kraken Spot OHLC's 720-bar window
+  backfill_pairs:
+    BTC: PF_XBTUSD
+    XRP: PF_XRPUSD
+  timeframes:
+    context: 4h
+    trigger: 1h
+  cache_dir: data
+  min_history_days: 550   # >= 18 months for backtests
+
+indicators:
+  bb_period: 20
+  bb_std: 2.0
+  sma_period: 50
+  atr_period: 14
+  volume_period: 20
+
+context:
+  squeeze_lookback: 100
+  squeeze_percentile: 20.0
+  upper_band_pct_b: 0.85
+  lower_band_pct_b: 0.15
+
+trigger:
+  min_wick_range_ratio: 0.50   # wick >= 50% of total candle range
+  min_wick_body_ratio: 1.50    # wick >= 1.5x candle body
+  buy_require_volume_above_avg: true
+  sell_require_volume_above_avg: false
+  cooldown_hours: 4.0          # no repeat alert per asset and direction for 4 hours
+
+backtest:
+  initial_capital: 10000.0
+  atr_stop_multiplier: 0.25    # stop = signal_low - 0.25 * ATR14
+  max_hold_hours: 48
+  fee_bps: 10.0                # 10 bps per side
+  slippage_bps: 5.0            # 5 bps per fill
+  trades_csv_dir: reports
+
+live:
+  poll_interval_seconds: 60
+  alerts_log_file: alerts.log
+  state_file: live_state.json
