@@ -1,3 +1,5 @@
+"C:\Users\User\Pictures\trade flare.webp"
+
 # btc-xrp-trade-flare
 
 A Python 3.11+ two-layer day-trading notification system for **BTC** (`XBTUSD`) and **XRP** (`XRPUSD`). It never places orders — it only detects setups and emits buy/sell alerts.
