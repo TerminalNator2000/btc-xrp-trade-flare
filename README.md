@@ -1,4 +1,4 @@
-"C:\Users\User\Pictures\trade flare.webp"
+C:\Users\User\Pictures\trade flare.webp
 
 # btc-xrp-trade-flare
 
