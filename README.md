@@ -1,4 +1,5 @@
-C:\Users\User\Pictures\trade flare.webp
+<img width="2736" height="912" alt="trade flare" src="https://github.com/user-attachments/assets/de6ae510-3d6d-42b9-ae90-a3b477f58a3f" />
+
 
 # btc-xrp-trade-flare
 
